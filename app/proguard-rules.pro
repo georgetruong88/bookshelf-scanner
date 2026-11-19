@@ -1,0 +1,3 @@
+-keep class com.bookshelfscanner.data.** { *; }
+-keepattributes Signature
+-keepattributes *Annotation*
